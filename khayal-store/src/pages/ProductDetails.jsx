@@ -219,7 +219,7 @@ export default function ProductDetails() {
                 onClick={handleAddToCart}
                 className="w-full bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white text-lg py-6 shadow-xl"
               >
-                <ShoppingCart className="w-5 h-5 ml-2" />
+                <ShoppingCart className="w-5 h-4 ml-2" />
                 أضف إلى السلة
               </Button>
             </div>
